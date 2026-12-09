@@ -1,6 +1,6 @@
 {
   "name": "korean-resident-register-ocr",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "주민등록등본 이미지에서 글자를 추출하는 Node.js 라이브러리 | Extract text from a resident register copy image.",
   "keywords": [
     "korean",
