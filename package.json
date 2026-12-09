@@ -1,0 +1,51 @@
+{
+  "name": "korean-resident-register-ocr",
+  "version": "1.0.0",
+  "description": "주민등록등본 이미지에서 글자를 추출하는 Node.js 라이브러리 | Extract text from a resident register copy image.",
+  "keywords": [
+    "korean",
+    "korea",
+    "resident-register-ocr",
+    "document-ocr",
+    "address-extraction",
+    "주민등록등본OCR",
+    "등본인식",
+    "등본텍스트추출",
+    "서류OCR",
+    "apick"
+  ],
+  "license": "MIT",
+  "author": "APICK (https://apick.app)",
+  "homepage": "https://apick.app/dev_guide/ocr_identi4?utm_source=npm&utm_medium=lib&utm_campaign=korean-resident-register-ocr",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lead788/korean-resident-register-ocr.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lead788/korean-resident-register-ocr/issues"
+  },
+  "main": "./src/index.cjs",
+  "module": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "sideEffects": false
+}
